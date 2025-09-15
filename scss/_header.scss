@@ -1,0 +1,20 @@
+@use 'variaveis';
+@use 'mixins';
+.header{
+    grid-area: header;
+    width: variaveis.$tamanho-100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:white;
+    
+    &__img-box{
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        width: variaveis.$tamanho-100;
+    }
+    &__img{
+        @include mixins.tamanho-imagem;
+    }
+}

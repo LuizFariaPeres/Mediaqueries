@@ -1,0 +1,9 @@
+@use 'variaveis';
+
+@mixin espacamento-padronizado{
+    gap: variaveis.$gap-padrao;
+}
+@mixin tamanho-imagem{
+    width: 6.5em;
+    height: 3em;
+}

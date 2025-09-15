@@ -1,0 +1,47 @@
+@use 'variaveis';
+@use 'mixins';
+
+.banner{
+    display: flex;
+    align-self: flex-start;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin: 0 10em;
+    height: variaveis.$tamanho-70;
+    gap: variaveis.$borda-padrao;
+    width: variaveis.$tamanho-25;
+    border-radius: variaveis.$borda-padrao;
+
+    &__img{
+        display: flex;
+        width: variaveis.$tamanho-70;
+        height: variaveis.$tamanho-70;
+    }
+}
+.banner-sobre{
+    display: flex;
+    align-self: flex-start;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin: 0 10em;
+    height: variaveis.$tamanho-70;
+    gap: variaveis.$borda-padrao;
+    width: variaveis.$tamanho-25;
+    border-radius: variaveis.$borda-padrao;
+
+    &__img{
+        width: variaveis.$tamanho-100;
+        height: variaveis.$tamanho-70;
+    }
+}
+.img__box{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: variaveis.$tamanho-100;
+    &__sizing{
+        @include mixins.tamanho-imagem;
+    }
+}

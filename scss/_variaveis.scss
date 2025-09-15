@@ -1,0 +1,11 @@
+@use 'sass:math';
+$branco: white;
+$preto: black;
+$azul: blue; 
+$gradiente: linear-gradient(0deg,rgba(0, 98, 227, 1) 0%, rgba(253, 90, 45, 1) 100%);
+$tamanho-100: 100%;
+$tamanho-70: 70%;
+$tamanho-50: calc($tamanho-100 /2);
+$tamanho-25: calc($tamanho-100 /4);
+$gap-padrao: 0.5em;
+$borda-padrao: 20px;

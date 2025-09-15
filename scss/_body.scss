@@ -1,0 +1,36 @@
+@use 'variaveis';
+@use 'mixins';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Audiowide", sans-serif;
+    font-size: 17px;
+    font-style: normal;
+}   
+.conteiner{
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "nav nav nav"
+    "section section section"
+    "section section section"
+    ;
+    min-height: 100vh;
+
+}
+.main{
+    grid-area: section;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-direction: column;
+    width: variaveis.$tamanho-100;
+    gap: variaveis.$gap-padrao;
+    background: variaveis.$gradiente;
+}
+
+.mobile__display{
+    display: none;
+}

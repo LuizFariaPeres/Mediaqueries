@@ -1,0 +1,32 @@
+@use 'variaveis';
+@use 'mixins';
+@use 'body';
+
+.conteudo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: variaveis.$tamanho-50;
+    padding: 1.5em;
+    margin: variaveis.$gap-padrao 2em;
+    background-color: variaveis.$branco;
+    color: variaveis.$preto;
+    border-radius: variaveis.$borda-padrao;
+}
+.conteudo-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: variaveis.$tamanho-50;
+    height: variaveis.$tamanho-25;
+    gap: 10px;  
+    padding: variaveis.$borda-padrao;
+    margin: 0 2em;
+    background-color: variaveis.$branco;
+    color: variaveis.$preto;
+    border-radius: variaveis.$borda-padrao;
+     
+    &__img{
+        width: variaveis.$tamanho-100;
+    }
+}
